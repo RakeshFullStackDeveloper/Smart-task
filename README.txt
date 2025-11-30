@@ -1,0 +1,1 @@
+Full project files are shown in chat canvas. Please copy them manually.
